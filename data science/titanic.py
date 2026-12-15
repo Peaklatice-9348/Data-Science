@@ -47,3 +47,5 @@ print(titanic_data.sort_values(by='Age',ascending=False))
 #operations on text data
 titanic_data['Name'] = titanic_data['Name'].str.upper()
 print(titanic_data)
+titanic_data['Surname'] = titanic_data['Name'].str.split(' ').str.get(-1)
+print(titanic_data)
